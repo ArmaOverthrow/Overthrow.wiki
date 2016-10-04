@@ -64,3 +64,6 @@ Every major island has at least one broadcast tower that NATO uses to broadcast 
 
 ## Cause mayhem
 The brute force method is to simply kill the NATO Gendarmerie forces and attempt to capture the many NATO bases around Tanoa, but it won't be easy because Babylon's too tough.
+
+#Development and where this mod is going
+Check our public roadmap and task board at https://github.com/armazac/Overthrow/projects for the latest information on what's happening with Overthrow.
