@@ -19,7 +19,7 @@ Stability in a town will drop quickly if NATO soldiers are dying there. Civilian
 Each island also has at least one broadcast tower marked on the map, if NATO does not control this tower stability will drop in all towns within broadcast range.
 
 ##Money
-Legal items can be purchased from the many stores found around the place. Illegal items (guns, drugs, etc) can be found on black market dealers that might not be easy to track down, but every town/city has at least one. Boats can be purchased at most jetties.
+Legal items can be purchased from the many stores found around the place. Illegal items (guns, drugs, etc) can be found on black market dealers that might not be easy to track down, but every town/city has at least one. Boats can be purchased at most jetties. Some real estate can be purchased for use as a fast travel destination or leased for passive income.
 
 ## Standing
 Each player has a local standing that affects prices in that town as well as your fame/infamy amongst NATO, criminals and civilians. Your standing will drop severely if you kill civilians. Standing can be gained by neutralizing criminals or completing missions that help the town. Your 'global standing' is a sum of your standing in all towns across the country and does have an effect as well.
