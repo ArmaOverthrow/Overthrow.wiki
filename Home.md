@@ -42,6 +42,9 @@ Say 'yes' to the tutorial to get some further background and direction for where
 ##Destabilize
 The game begins with a relatively stable Tanoa, and the magic happens when there is instability, especially when there is a gradient between different regions allowing you to take advantage of the above mechanics. Therefore you need to cut stability. There are plenty of ways you can do this, don't follow this guide in order just use it to give you some ideas of what YOU might have fun doing.
 
+##Getting around
+Cars can be purchased from most fuel stations and other workshops. There are also plenty just laying around on the side of the road that can be used if you don't care about stealing someone else's wheels, just don't let NATO see you doing it.
+
 ##Scavenge
 Find any towns with less than 50% stability using your map. You can be assured that there are criminals in these towns, already or there will be soon. Go there and 'PLACE' a camp nearby and wait for the fireworks to begin. After shootouts between NATO and gangs there will be plenty of items just laying around for you to pick up and take to the closest store for sale, while also building your own armory which might come in handy later. Depending on the state of the town garrison (and pure luck) the stability in this town may also drop, opening up further opportunity.
 
