@@ -41,7 +41,7 @@ Find any towns with less than 50% stability using your map. You can be assured t
 In your starting house there is a map, scroll your mouse wheel on it and choose "Most Wanted". Any towns that have active gangs will have a gang leader. Local businessmen will put a bounty on the gang leader's head if it's hurting business and they feel that NATO is not doing anything about it. This can be very good money early on, but note that killing criminals and especially gang leaders will raise stability in that town very quickly, however criminals carry a much wider assortment of weapons for your collection.
 
 ## Trade
-Stability and your standing affects local prices, as well as the population of the town. Buy where stability, population and your standing is high, sell where stability/population is low and your standing is high/neutral. Most (but not all) shops in Tanoa are open and have an inventory they will keep track of. Trade does not affect stability.
+Stability and your standing affects local prices, as well as the population of the town. Buy where stability, population and your standing is high, sell where stability/population is low and your standing is high/neutral. Most (but not all) shops in Tanoa are open 24/7 and have an inventory they will keep track of. Trade does not affect stability but buying legal items does have a slight positive effect on standing.
 
 ##Radio towers
 Every major island has at least one broadcast tower that NATO uses to broadcast Fox News 24 hrs a day. Capturing these towers will drop stability for all towns in range as we use them to broadcast roots reggae music and show people what's really happening in Tanoa and the world.
