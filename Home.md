@@ -5,6 +5,8 @@ The year is 2025. Five years ago the small Pacific nation of Tanoa was the scene
 
 Various protests were planned and although numbers started out small, they soon grew to hundreds and started to garner international attention. The many disparate groups had different ideologies and backgrounds but a popular Tanoan vlogger known as Boroboro rose to prominence with a message of unity that went viral at the beginning of July 2025, prompting him to call for a protest in the nation's capital and inviting all groups to attend under the one banner of "Free Tanoa" on July 26. At this event, he is assassinated by an unknown gunman.
 
+![](http://i.imgur.com/yPPfb5Q.jpg)
+
 You awake on the morning of Sunday, July 27, 2025 to a strange new feeling of insecurity and uncertainty. Neither NATO or Tanoans have these islands under control, that is obvious, and you could sit around and watch it all fall apart, or you can make a difference.
 
 # Concepts
