@@ -47,4 +47,4 @@ Stability and your standing affects local prices, as well as the population of t
 Every major island has at least one broadcast tower that NATO uses to broadcast Fox News 24 hrs a day. Capturing these towers will drop stability for all towns in range as we use them to broadcast roots reggae music and show people what's really happening in Tanoa and the world.
 
 ## Cause mayhem
-The brute force method is to simply kill the NATO Gendarmerie forces and attempt to capture the many NATO bases around Tanoa, but it won't be easy.
+The brute force method is to simply kill the NATO Gendarmerie forces and attempt to capture the many NATO bases around Tanoa, but it won't be easy because Babylon's too tough.
