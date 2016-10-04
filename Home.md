@@ -1,16 +1,47 @@
 Welcome to Overthrow.Tanoa
 
 # Background
-NATO forces are occupying Tanoa after removing an evil dictator. Various smaller towns are still in a state of disarray but order has been achieved for the most part and the economy has started to recover, however many start to grow weary about the lack of local leadership and various criminal elements have been spotted in the less stable regions of the country. The time is ripe for revolution. It's time to take Tanoa back.
+The year is 2025. Five years ago the small Pacific nation of Tanoa was the scene of a short but effective war to remove a brutal dictator by NATO forces after news of atrocities spread across the internet, mounting international pressure to act. Since the removal the nation has still not recovered, and no efforts have been made to return the country to an independent democracy. Earlier this year various movements started to form on Facebook and by March the hashtag #FreeTanoa was a common sight in the trending list on Twitter.
 
-# Stability
-Each town in Tanoa has a stability percentage that affects local prices and the garrison strength of the town. NATO will decide to abandon a town if it drops too low and they are unable to establish order. Stability is only increased by killing criminal elements, which will continue to arrive after NATO has abandoned a town even if stability is high. Stability will decrease when NATO or civilians are killed.
+Various protests were planned and although numbers started out small, they soon grew to hundreds and started to garner international attention. The many disparate groups had different ideologies and backgrounds but a popular Tanoan vlogger known as Boroboro rose to prominence with a message of unity that went viral at the beginning of July 2025, prompting him to call for a protest in the nation's capital and inviting all groups to attend under the one banner of "Free Tanoa" on July 26. At this event, he is assassinated by an unknown gunman.
 
-# Standing
-Each player also has a local standing that affects prices. Standing is increased by killing criminal elements (red, opfor) or by throwing lots of money around buying real estate, walking up to civilians and giving it to them, or hiring them. Standing will decrease when you kill NATO or civilians.
+You awake on the morning of Sunday, July 27, 2025 to a strange new feeling of insecurity and uncertainty. Neither NATO or Tanoans have these islands under control, that is obvious, and you could sit around and watch it all fall apart, or you can make a difference.
 
-# Trade
-Stability and your standing affects local prices. Buy where stability (and your standing) is high, sell where stability is low and your standing is high. Most (but not all) shops in Tanoa are open and have an inventory they will keep track of. Population will also have a small affect on prices, with lower population towns fetching higher prices.
+# Concepts
+## Stability
+Each town in Tanoa has a stability rating that affects local prices and the garrison strength of the town. NATO will decide to abandon a town if it drops too low and they are unable to establish order. When stability is low, criminal elements will move in and attempt to destabilize the town further and keep it unstable for their nefarious deeds. 
 
-# Economy
-When local shops run out of inventory they will order from a local distribution center to replenish stock, so you won't ever run out of Toolkits don't worry, as long as the truck makes it that is.
+Stability in a town will drop quickly if NATO soldiers are dying there. Civilian deaths will also hurt stability but nowhere near as much. 
+
+Each island also has at least one broadcast tower marked on the map, if NATO does not control this tower stability will drop in all towns within broadcast range.
+
+##Money
+Legal items can be purchased from the many stores found around the place. Illegal items (guns, drugs, etc) can be found on black market dealers that might not be easy to track down, but every town/city has at least one. Boats can be purchased at most jetties.
+
+## Standing
+Each player has a local standing that affects prices in that town as well as your fame/infamy amongst NATO, criminals and civilians. Your standing will drop severely if you kill civilians. Standing can be gained by neutralizing criminals or completing missions that help the town. Your 'global standing' is a sum of your standing in all towns across the country and does have an effect as well.
+
+## Influence
+You earn influence performing most tasks, think of it as "XP". For now you can only spend these points to ask civilians for intel on local garrisons but this will be expanded to a perk system soon (tm).
+
+#What to do
+## Tutorial
+Say 'yes' to the tutorial to get some further background and direction for where to go.
+
+##Destabilize
+The game begins with a relatively stable Tanoa, and the magic happens when there is instability, especially when there is a gradient between different regions allowing you to take advantage of the above mechanics. Therefore you need to cut stability. There are plenty of ways you can do this, don't follow this guide in order just use it to give you some ideas of what YOU might have fun doing.
+
+##Scavenge
+Find any towns with less than 50% stability using your map. You can be assured that there are criminals in these towns, already or there will be soon. Go there and 'PLACE' a camp nearby and wait for the fireworks to begin. After shootouts between NATO and gangs there will be plenty of items just laying around for you to pick up and take to the closest store for sale, while also building your own armory which might come in handy later. Depending on the state of the town garrison (and pure luck) the stability in this town may also drop, opening up further opportunity.
+
+##Hunt bounties
+In your starting house there is a map, scroll your mouse wheel on it and choose "Most Wanted". Any towns that have active gangs will have a gang leader. Local businessmen will put a bounty on the gang leader's head if it's hurting business and they feel that NATO is not doing anything about it. This can be very good money early on, but note that killing criminals and especially gang leaders will raise stability in that town very quickly, however criminals carry a much wider assortment of weapons for your collection.
+
+## Trade
+Stability and your standing affects local prices, as well as the population of the town. Buy where stability, population and your standing is high, sell where stability/population is low and your standing is high/neutral. Most (but not all) shops in Tanoa are open and have an inventory they will keep track of. Trade does not affect stability.
+
+##Radio towers
+Every major island has at least one broadcast tower that NATO uses to broadcast Fox News 24 hrs a day. Capturing these towers will drop stability for all towns in range as we use them to broadcast roots reggae music and show people what's really happening in Tanoa and the world.
+
+## Cause mayhem
+The brute force method is to simply kill the NATO Gendarmerie forces and attempt to capture the many NATO bases around Tanoa, but it won't be easy.
