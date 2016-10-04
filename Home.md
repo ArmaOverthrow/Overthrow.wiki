@@ -1,7 +1,7 @@
 Overthrow is a dynamic single-player/co-op revolution campaign mod for ARMA 3 Apex.
 
 # Background
-The year is 2025. Five years ago the small Pacific nation of Tanoa was the scene of a short but effective war to remove a brutal dictator by NATO forces after news of atrocities spread across the internet, mounting international pressure to act. Since the removal the nation has still not recovered, and no efforts have been made to return the country to an independent democracy. Earlier this year various movements started to form on Facebook and by March the hashtag #FreeTanoa was a common sight in the trending list on Twitter.
+The year is 2025. Five years ago the small Pacific nation of Tanoa was the scene of a short but effective war to remove a brutal dictator by NATO forces after news of atrocities spread across the internet, mounting international pressure to act. Since the removal Tanoa has still not recovered financially and no efforts have been made to return the country to an independent democracy. Earlier this year various movements started to form on Facebook and by March the hashtag #FreeTanoa was a common sight in the trending list on Twitter.
 
 Various protests were planned and although numbers started out small, they soon grew to hundreds and started to garner international attention. The many disparate groups had different ideologies and backgrounds but a popular Tanoan vlogger known as Boroboro rose to prominence with a message of unity that went viral at the beginning of July 2025, prompting him to call for a protest in the nation's capital and inviting all groups to attend under the one banner of "Free Tanoa" on July 26. At this event, he is assassinated by an unknown gunman.
 
