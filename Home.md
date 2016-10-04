@@ -12,6 +12,8 @@ You awake on the morning of Sunday, July 27, 2025 to a strange new feeling of in
 
 # Concepts
 ## Stability
+Main article: [[Stability]]
+
 Each town in Tanoa has a stability rating that affects local prices and the garrison strength of the town. NATO will decide to abandon a town if it drops too low and they are unable to establish order. When stability is low, criminal elements will move in and attempt to destabilize the town further and keep it unstable for their nefarious deeds. 
 
 Stability in a town will drop quickly if NATO soldiers are dying there. Civilian deaths will also hurt stability but nowhere near as much. 
@@ -19,12 +21,15 @@ Stability in a town will drop quickly if NATO soldiers are dying there. Civilian
 Each island also has at least one broadcast tower marked on the map, if NATO does not control this tower stability will drop in all towns within broadcast range.
 
 ##Money
+Main article: [[Money]]
 Legal items can be purchased from the many stores found around the place. Illegal items (guns, drugs, etc) can be found on black market dealers that might not be easy to track down, but every town/city has at least one. Boats can be purchased at most jetties. Some real estate can be purchased for use as a fast travel destination or leased for passive income.
 
 ## Standing
+Main article: [[Standing]]
 Each player has a local standing that affects prices in that town as well as your fame/infamy amongst NATO, criminals and civilians. Your standing will drop severely if you kill civilians. Standing can be gained by neutralizing criminals or completing missions that help the town. Your 'global standing' is a sum of your standing in all towns across the country and does have an effect as well.
 
 ## Influence
+Main article: [[Influence]]
 You earn influence performing most tasks, think of it as "XP". For now you can only spend these points to ask civilians for intel on local garrisons but this will be expanded to a perk system soon (tm).
 
 #What to do
