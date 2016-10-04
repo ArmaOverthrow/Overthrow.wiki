@@ -1,4 +1,4 @@
-Welcome to Overthrow.Tanoa
+Overthrow is a dynamic single-player/co-op revolution campaign mod for ARMA 3 Apex.
 
 # Background
 The year is 2025. Five years ago the small Pacific nation of Tanoa was the scene of a short but effective war to remove a brutal dictator by NATO forces after news of atrocities spread across the internet, mounting international pressure to act. Since the removal the nation has still not recovered, and no efforts have been made to return the country to an independent democracy. Earlier this year various movements started to form on Facebook and by March the hashtag #FreeTanoa was a common sight in the trending list on Twitter.
