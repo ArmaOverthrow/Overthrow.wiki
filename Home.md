@@ -43,6 +43,11 @@ In your starting house there is a map, scroll your mouse wheel on it and choose 
 ## Trade
 Stability and your standing affects local prices, as well as the population of the town. Buy where stability, population and your standing is high, sell where stability/population is low and your standing is high/neutral. Most (but not all) shops in Tanoa are open 24/7 and have an inventory they will keep track of. Trade does not affect stability but buying legal items does have a slight positive effect on standing.
 
+## Deal drugs
+Black market dealers will sell you various drugs that can be sold to civilians by approaching them and asking but be careful, if NATO see you or find any using their "stop and search" powers they will confiscate it and you will forfeit any funds used to acquire them. If criminals see you they will just open fire, as you are dealing on their turf.
+
+Acquiring a mobile phone will let the customers come to you, orders will come in via SMS and you can choose to respond to them or not. However, responding quickly to orders often will raise your reputation as a reliable supplier, bringing you more business and from further afield.
+
 ##Radio towers
 Every major island has at least one broadcast tower that NATO uses to broadcast Fox News 24 hrs a day. Capturing these towers will drop stability for all towns in range as we use them to broadcast roots reggae music and show people what's really happening in Tanoa and the world.
 
