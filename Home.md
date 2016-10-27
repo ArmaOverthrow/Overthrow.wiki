@@ -67,3 +67,6 @@ The brute force method is to simply kill the NATO Gendarmerie forces and attempt
 
 #Development and where this mod is going
 Check our public roadmap and task board at https://github.com/armazac/Overthrow/projects for the latest information on what's happening with Overthrow.
+
+#Need more help?
+Join our public discord channel! https://discord.gg/R3ghxge
