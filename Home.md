@@ -33,7 +33,7 @@ Each player has a local standing that affects prices in that town as well as you
 ## Influence
 Main article: [[Influence]]
 
-You earn influence performing most tasks, think of it as "XP". For now you can only spend these points to ask civilians for intel on local garrisons but this will be expanded to a perk system soon (tm).
+You earn influence every 10 minutes, and will earn more according to how many towns, radio towers and objectives the resistance controls. You will also receive an injection of influence when any of the above are captured. Influence can be spent on perks that improve your character.
 
 #What to do
 ## Tutorial
