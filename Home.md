@@ -43,7 +43,7 @@ Say 'yes' to the tutorial to get some further background and direction for where
 The game begins with a relatively stable Tanoa, and the magic happens when there is instability, especially when there is a gradient between different regions allowing you to take advantage of the above mechanics. Therefore you need to cut stability. There are plenty of ways you can do this, don't follow this guide in order just use it to give you some ideas of what YOU might have fun doing.
 
 ##Getting around
-Cars can be purchased from most fuel stations and other workshops. There are also plenty just laying around on the side of the road that can be used if you don't care about stealing someone else's wheels, just don't let NATO see you doing it.
+Cars can be purchased from most fuel stations and other workshops. There are also plenty just laying around on the side of the road that can be used if you don't care about stealing someone else's wheels.
 
 ##Scavenge
 Find any towns with less than 50% stability using your map. You can be assured that there are criminals in these towns, already or there will be soon. Go there and 'PLACE' a camp nearby and wait for the fireworks to begin. After shootouts between NATO and gangs there will be plenty of items just laying around for you to pick up and take to the closest store for sale, while also building your own armory which might come in handy later. Depending on the state of the town garrison (and pure luck) the stability in this town may also drop, opening up further opportunity.
@@ -56,8 +56,6 @@ Stability and your standing affects local prices, as well as the population of t
 
 ## Deal drugs
 Black market dealers will sell you various drugs that can be sold to civilians by approaching them and asking but be careful, if NATO see you or find any using their "stop and search" powers they will confiscate it and you will forfeit any funds used to acquire them. If criminals see you they will just open fire, as you are dealing on their turf.
-
-Acquiring a mobile phone will let the customers come to you, orders will come in via SMS and you can choose to respond to them or not. However, responding quickly to orders often will raise your reputation as a reliable supplier, bringing you more business and from further afield.
 
 ##Radio towers
 Every major island has at least one broadcast tower that NATO uses to broadcast Fox News 24 hrs a day. Capturing these towers will drop stability for all towns in range as we use them to broadcast roots reggae music and show people what's really happening in Tanoa and the world.
