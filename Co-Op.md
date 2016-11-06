@@ -28,6 +28,6 @@ Then click on "persistent save".
 
 # Loading
 
-To load a persistent save, restart the mission again to get the main menu and choose "Load Persistent Save". When you are finished playing just select "Save & Exit" as you would normally, then when you want to continue from the Arma 3 main menu just click "Revert".
+To load a persistent save, you need to restart your "server" and the mission to get the main menu, and just choose "Load Persistent Save".
 
 ![](http://i.imgur.com/fHZiuNM.png)
