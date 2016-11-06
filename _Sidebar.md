@@ -1,5 +1,9 @@
-# Wiki
+# Quick Starts
 * [[Installation]]
+* [[Single Player]]
+* [[Co-Op]]
+* [[How to join the public server]]
+* [[How to run a dedicated server]]
 
 # External Links
 * [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=774201744)
