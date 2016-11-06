@@ -16,6 +16,16 @@ Copy the key signatures to your server's "Keys" folder as you would for any othe
 
 (Note that your version numbers may be different.. just ensure that you are always using the latest versions)
 
+# Command Line
+You need to load all 3 mods under the "-mod" commandline parameter in this order:
+
+``
+-mod=@CBA_A3;@ace;@Overthrow;
+``
+
+# Updating
+You need to ensure your server is always up to date with the latest versions or players that have already updated via steam will be kicked off. Make sure to repeat the "server keys" step above, and clear out older .bisign files as you do.
+
 # FAQ
 ## What happens when noone is online?
 
@@ -32,6 +42,3 @@ Restart your server  and select the mission again (or use the #restart admin com
 ## Why does persistent save take so long on a dedicated server?
 
 We wish we knew
-
-# Updating
-You need to ensure your server is always up to date with the latest versions or players that have already updated via steam will be kicked off. Make sure to repeat the "server keys" step above, and clear out older .bisign files as you do.
