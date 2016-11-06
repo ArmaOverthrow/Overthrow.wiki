@@ -46,6 +46,9 @@ You earn influence every 10 minutes, and will earn more according to how many to
 ## Tutorial
 Say 'yes' to the tutorial to get some further background and direction for where to go.
 
+## Put on some appropriate music
+Try our [YouTube playlist] (https://www.youtube.com/watch?v=LfeIfiiBTfY&list=PLUrzXEa-EVEfOuskTrGAqQK3UUpoUDgrJ)
+
 ##Destabilize
 The game begins with a relatively stable Tanoa, and the magic happens when there is instability, especially when there is a gradient between different regions allowing you to take advantage of the above mechanics. Therefore you need to cut stability. There are plenty of ways you can do this, don't follow this guide in order just use it to give you some ideas of what YOU might have fun doing.
 
