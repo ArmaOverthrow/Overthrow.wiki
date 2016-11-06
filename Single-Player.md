@@ -32,3 +32,7 @@ To load a persistent save, restart the mission again to get the main menu and ch
 # Reset UI
 
 We understand that the default Arma save system can be very tempting in Single Player, so if you do use it don't worry most systems will still operate normally after a load, but we recommend hitting the "persistent save" button asap to ensure progress is not lost, and you can get your UI and 'Y' key functions back using the "Reset UI" option on the Tanoa map.
+
+# Converting a SP save to MP
+
+If you decide that you want to play your save with some friends that is no problem (with just one drawback). Simply start a game in MP normally (see [[Co-Op]]) and choose "Load persistent save". Your single player character will be different to your MP character, but everything else will be the same and you will be able to access any ammoboxes you had in SP etc. For the foreseeable future this will remain, as we believe it's more fun to start on an even playing field with your friends if you move to co-op. We are open to some ideas for transfer though.
