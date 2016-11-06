@@ -27,6 +27,7 @@ You need to load all 3 mods under the "-mod" commandline parameter in this order
 Put the following in your username.Arma3Profile file (ie /A3DS/Profiles/Users/SYSTEM/SYSTEM.Arma3Profile)
 
 ``
+
 class DifficultyPresets
 {
 	class CustomDifficulty
@@ -58,6 +59,7 @@ class DifficultyPresets
 		aiLevelPreset=0;
 	};
 };
+
 ``
 
 # Updating
