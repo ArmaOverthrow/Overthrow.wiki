@@ -14,7 +14,7 @@ Stability goes up when the town is well-protected and criminal elements are bein
 At the beginning of the game all towns are controlled by [[NATO]]. During this state they will continue to police the town and send new [[Gendarmerie]] to reinforce when required.
 
 ## Anarchy
-When stability drops below 10% NATO will put the town into a state of "anarchy" and deploy a QRF to restore order. If this operation is not successful then NATO will abandon it (for now). Towns in a state of anarchy will also attract a high number of criminal gangs. The town will stay in a state of "anarchy" after abandonment until stability goes back over 50%.
+When stability drops below 10% NATO will put the town into a state of "anarchy" and deploy a QRF to restore order. If this operation is not successful then NATO will abandon it (for now). Towns in a state of anarchy will also attract a high number of criminal gangs. During this state taxes are still paid to the resistance but due to the difficulty obtaining them it will be much less. The town will stay in a state of "anarchy" after abandonment until stability goes back over 50%.
 
 ## Resistance Controlled
 A town that is abandoned by NATO and over 50% stability is considered under the control of the resistance and liberated. Taxes from the public there will be paid to the resistance and distributed evenly amongst all online players.
