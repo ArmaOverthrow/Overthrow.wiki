@@ -10,7 +10,7 @@ With your dedicated server already setup (with APEX) and running a vanilla insta
 Copy these folders as is to your server's root folder.
 
 # Server keys
-Copy the key signatures to your server's "Keys" folder as you would for any other mod. Each of those 3 folders contains a "keys" folder, copy all of the ".bisign" files from them to your server's own "/Keys" folder so it looks something like this:
+Copy the key signatures to your server's "Keys" folder as you would for any other mod. Each of those 3 folders contains a "keys" folder, copy all of the ".bikey" files from them to your server's own "/Keys" folder so it looks something like this:
 
 ![](http://i.imgur.com/zIIZINd.png)
 
@@ -24,7 +24,7 @@ You need to load all 3 mods under the "-mod" commandline parameter in this order
 ``
 
 # Updating
-You need to ensure your server is always up to date with the latest versions or players that have already updated via steam will be kicked off. Make sure to repeat the "server keys" step above, and clear out older .bisign files as you do.
+You need to ensure your server is always up to date with the latest versions or players that have already updated via steam will be kicked off. Make sure to repeat the "server keys" step above, and clear out older .bikey files as you do.
 
 # FAQ
 ## What happens when noone is online?
