@@ -75,3 +75,7 @@ Restart your server  and select the mission again (or use the #restart admin com
 
 ## Why does persistent save take so long on a dedicated server?
 We wish we knew
+
+## Why is it a mod and not just a mission?
+
+There are items modded in and will be much more as time goes on, as well as new maps etc. We understand that regular updates can be taxing on a person running a dedicated server and a mission would make this easier, however the scope of this mod will expand rapidly and updates will slow down as we approach 1.0.0
