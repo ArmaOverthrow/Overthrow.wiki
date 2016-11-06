@@ -17,19 +17,19 @@ Copy the key signatures to your server's "Keys" folder as you would for any othe
 (Note that your version numbers may be different.. just ensure that you are always using the latest versions)
 
 # FAQ
-* What happens when noone is online?
+## What happens when noone is online?
 
 Time will still pass at the same rate. NATO will not begin any attacks. Criminal gangs will not be created but existing ones will remain. Radio towers and police stations will still affect stability at the normal rate.
 
-* What happens when I disconnect/reconnect (or crash)
+## What happens when I disconnect/reconnect (or crash)
 
 Your recruited AI will remain doing whatever it was they were doing, you will regain control of them when you reconnect. The loadout you had at disconnection will be re-applied on connection. Your money, owned buildings and all character progress etc will all be retained per server.
 
-* How do I load my persistent save?
+## How do I load my persistent save?
 
 Restart your server  and select the mission again (or use the #restart admin command) then choose "Load Persistent Save".
 
-* Why does persistent save take so long on a dedicated server?
+## Why does persistent save take so long on a dedicated server?
 
 We wish we knew
 
