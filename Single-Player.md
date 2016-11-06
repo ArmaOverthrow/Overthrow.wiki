@@ -29,3 +29,6 @@ To load a persistent save, restart the mission again to get the main menu and ch
 
 ![](http://i.imgur.com/fHZiuNM.png)
 
+# Reset UI
+
+We understand that the default Arma save system can be very tempting in Single Player, so if you do use it don't worry most systems will still operate normally after a load, but we recommend hitting the "persistent save" button asap to ensure progress is not lost, and you can get your UI and 'Y' key functions back using the "Reset UI" option on the Tanoa map.
