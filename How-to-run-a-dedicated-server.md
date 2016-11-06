@@ -26,7 +26,7 @@ You need to load all 3 mods under the "-mod" commandline parameter in this order
 # Recommended Difficulty Settings (Custom)
 Put the following in your username.Arma3Profile file (ie /A3DS/Profiles/Users/SYSTEM/SYSTEM.Arma3Profile)
 
-``
+```
 class DifficultyPresets
 {
 	class CustomDifficulty
@@ -58,7 +58,7 @@ class DifficultyPresets
 		aiLevelPreset=0;
 	};
 };
-``
+```
 
 # Updating
 You need to ensure your server is always up to date with the latest versions or players that have already updated via steam will be kicked off. Make sure to repeat the "server keys" step above, and clear out older .bikey files as you do.
