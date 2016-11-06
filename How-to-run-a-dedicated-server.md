@@ -24,7 +24,7 @@ You need to load all 3 mods under the "-mod" commandline parameter in this order
 ``
 
 # Recommended Difficulty Settings (Custom)
-Put the following in your username.Arma3Profile file (ie /A3DS/Profiles/Users/SYSTEM/SYSTEM.Arma3Profile)
+Put the following in username.Arma3Profile (ie /A3DS/Profiles/Users/SYSTEM/SYSTEM.Arma3Profile). Choose "Custom" difficulty when voting for the mission.
 
 ```
 class DifficultyPresets
