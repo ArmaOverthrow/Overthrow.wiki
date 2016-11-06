@@ -23,22 +23,55 @@ You need to load all 3 mods under the "-mod" commandline parameter in this order
 -mod=@CBA_A3;@ace;@Overthrow;
 ``
 
+# Recommended Difficulty Settings (Custom)
+Put the following in your username.Arma3Profile file (ie /A3DS/Profiles/Users/SYSTEM/SYSTEM.Arma3Profile)
+
+``
+class DifficultyPresets
+{
+	class CustomDifficulty
+	{
+		class Options
+		{
+			groupIndicators=2;
+			friendlyTags=2;
+			enemyTags=0;
+			detectedMines=2;
+			commands=2;
+			waypoints=2;
+			weaponInfo=2;
+			stanceIndicator=2;
+			reducedDamage=1;
+			staminaBar=1;
+			weaponCrosshair=0;
+			visionAid=0;
+			thirdPersonView=1;
+			cameraShake=1;
+			scoreTable=0;
+			deathMessages=0;
+			vonID=1;
+			mapContent=1;
+			autoReport=1;
+			multipleSaves=1;
+			squadRadar=0;
+		};
+		aiLevelPreset=0;
+	};
+};
+``
+
 # Updating
 You need to ensure your server is always up to date with the latest versions or players that have already updated via steam will be kicked off. Make sure to repeat the "server keys" step above, and clear out older .bikey files as you do.
 
 # FAQ
 ## What happens when no one is online?
-
 Time will still pass at the same rate. NATO will not begin any attacks. Criminal gangs will not be created but existing ones will remain. Radio towers and police stations will still affect stability at the normal rate.
 
 ## What happens when I disconnect/reconnect (or crash)
-
 Your recruited AI will remain doing whatever it was they were doing, you will regain control of them when you reconnect. The loadout you had at disconnection will be re-applied on connection. Your money, owned buildings and all character progress etc will all be retained per server.
 
 ## How do I load my persistent save?
-
 Restart your server  and select the mission again (or use the #restart admin command) then choose "Load Persistent Save".
 
 ## Why does persistent save take so long on a dedicated server?
-
 We wish we knew
