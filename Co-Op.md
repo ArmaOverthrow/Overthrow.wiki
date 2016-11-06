@@ -28,6 +28,6 @@ Then click on "persistent save".
 
 # Loading
 
-To load a persistent save, you need to restart your "server" and the mission to get the main menu, then just choose "Load Persistent Save". When you are finished playing select "Save & Exit" as you would normally, then when you want to continue just host a new server, select the mission and choose "Restart" instead of continue.
+To load a persistent save, you need to restart your "server" and the mission to get the main menu, then just choose "Load Persistent Save". When you are finished playing select "Save & Exit" as you would normally. When you want to continue just host a new server, select the mission and choose "Restart" instead of "Continue".
 
 ![](http://i.imgur.com/KQjqecw.jpg)
