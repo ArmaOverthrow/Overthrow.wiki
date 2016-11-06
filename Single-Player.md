@@ -11,7 +11,7 @@ Then expand the "Overthrow" campaign, select a map and click continue. If you wa
 
 ![](http://i.imgur.com/cUM6jlf.jpg)
 
-After a loading screen you will see a map, just click continue, and then "Start New Game".
+After a loading screen you will see a map, just click continue, and then "New Game".
 
 ![](http://i.imgur.com/M6zJuQW.jpg)
 
