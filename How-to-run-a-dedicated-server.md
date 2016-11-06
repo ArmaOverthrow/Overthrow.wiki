@@ -27,7 +27,7 @@ You need to load all 3 mods under the "-mod" commandline parameter in this order
 You need to ensure your server is always up to date with the latest versions or players that have already updated via steam will be kicked off. Make sure to repeat the "server keys" step above, and clear out older .bikey files as you do.
 
 # FAQ
-## What happens when noone is online?
+## What happens when no one is online?
 
 Time will still pass at the same rate. NATO will not begin any attacks. Criminal gangs will not be created but existing ones will remain. Radio towers and police stations will still affect stability at the normal rate.
 
