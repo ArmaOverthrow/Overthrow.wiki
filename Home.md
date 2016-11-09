@@ -55,6 +55,8 @@ The game begins with a relatively stable Tanoa, and the magic happens when there
 ##Getting around
 Cars can be purchased from most fuel stations and other workshops. There are also plenty just laying around on the side of the road that can be used if you don't care about stealing someone else's wheels.
 
+You can also utilise the fast travel system to effortlessly move between your built structures, purchased homes,  or conquered locations. 
+
 ##Scavenge
 Find any towns with less than 50% stability using your map. You can be assured that there are criminals in these towns, already or there will be soon. Go there and 'PLACE' a camp nearby and wait for the fireworks to begin. After shootouts between NATO and gangs there will be plenty of items just laying around for you to pick up and take to the closest store for sale, while also building your own armory which might come in handy later. Depending on the state of the town garrison (and pure luck) the stability in this town may also drop, opening up further opportunity.
 
