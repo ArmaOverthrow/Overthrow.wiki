@@ -32,6 +32,8 @@ Main article: [[Money]]
 
 Legal items can be purchased from the many stores found around the place. Illegal items (guns, drugs, etc) can be found on black market dealers that might not be easy to track down, but every town/city has at least one. Boats can be purchased at most jetties. Some real estate can be purchased for use as a fast travel destination or leased for passive income.
 
+In Multiplayer, 25% of your money will be lost on death. In your starting home is a safe that you can use to safely store money.
+
 ## Standing
 Main article: [[Standing]]
 
