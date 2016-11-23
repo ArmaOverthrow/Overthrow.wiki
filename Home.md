@@ -30,7 +30,13 @@ Each island also has at least one broadcast tower marked on the map, if NATO doe
 ##Money
 Main article: [[Money]]
 
-Legal items can be purchased from the many stores found around the place. Illegal items (guns, drugs, etc) can be found on black market dealers that might not be easy to track down, but every town/city has at least one. Boats can be purchased at most jetties. Some real estate can be purchased for use as a fast travel destination or leased for passive income.
+Making money can be done many ways. Stores are marked with a ($) on the map when you zoom into a town and will contain a shopkeeper that will buy legal items from you (radios, rangefinders, watches etc) as well as sell them back to you at a highly inflated cost.
+
+If you can get to one of the two major ports in Tanoa (Lijnhaven or Blue-Pearl) you can drive up to the marked building, press 'Y' and export the contents of your vehicle. If the resistance controls the port you can also export illegal items such as weapons and ammunition.
+
+Upgrading your [[Trade]] perk in the character sheet will get you cheaper buy prices.
+
+Black market dealers can be found in most towns but might not be easy to track down if there are a lot of houses, just ask shopkeepers about them or go to door to door looking for a man dressed in camo. Boats can be purchased at some jetties. Residential houses and apartments can be purchased and leased for passive income.
 
 In Multiplayer, 25% of your money will be lost on death. In your starting home is a safe that you can use to safely store money.
 
@@ -43,6 +49,21 @@ Each player has a local standing that affects prices in that town as well as you
 Main article: [[Influence]]
 
 You earn influence every 10 minutes, and will earn more according to how many towns, radio towers and objectives the resistance controls. You will also receive an injection of influence when any of the above are captured. Influence can be spent on perks that improve your character.
+
+## Real Estate
+Main article: [[Real Estate]]
+
+Most residential buildings can be purchased and used as fast travel points for yourself, or leased out for passive income. Rents will be much lower in towns that NATO controls or where stability and/or population is low. A mansion in a stable, resistance-controlled Georgetown will fetch the highest rent whereas a shack in unstable Namuvaka won't get you much.
+
+## Place
+Main article: [[Placing Items]]
+
+In your main menu under 'Y' there is an option to 'place' smaller items for a small cost around the world such as a [[Map]], [[Ammobox]], [[Safe]], [[Camp]], [[FOB]] and more.
+
+## Build
+Main article: [[Building]]
+
+In your main menu under 'Y' there is also an option to 'build' useful buildings such as a [[House]], [[Warehouse]], [[Barracks]], [[Workshop]] and more!
 
 #What to do
 ## Tutorial
