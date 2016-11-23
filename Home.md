@@ -45,6 +45,8 @@ Main article: [[Recruits]]
 
 Walking up to a civilian, pressing 'Y' and choosing 'Talk' will allow you to recruit that civilian for between $200 and $400 depending on your standing and the town. Once recruited you can command the AI by selecting them with F2, F3 etc and using standard Arma AI commands. Special Overthrow commands (such as the ever-useful [[Loot]] command) can be accessed by pressing 'Y' with the unit selected.
 
+Building a [[Barracks]] at captured objectives allows you to recruit entire [[squads]] into your [[High Command]] bar fully equipped using items from your [[Warehouse]].
+
 ## Standing
 Main article: [[Standing]]
 
