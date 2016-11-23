@@ -40,6 +40,11 @@ Black market dealers can be found in most towns but might not be easy to track d
 
 In Multiplayer, 25% of your money will be lost on death. In your starting home is a safe that you can use to safely store money.
 
+## Recruits
+Main article: [[Recruits]]
+
+Walking up to a civilian, pressing 'Y' and choosing 'Talk' will allow you to recruit that civilian for between $200 and $400 depending on your standing and the town. Once recruited you can command the AI by selecting them with F2, F3 etc and using standard Arma AI commands. Special Overthrow commands (such as the ever-useful [[Loot]] command) can be accessed by pressing 'Y' with the unit selected.
+
 ## Standing
 Main article: [[Standing]]
 
