@@ -47,6 +47,8 @@ Walking up to a civilian, pressing 'Y' and choosing 'Talk' will allow you to rec
 
 Building a [[Barracks]] at captured objectives allows you to recruit entire [[squads]] into your [[High Command]] bar fully equipped using items from your [[Warehouse]].
 
+Building a revolutionary army requires logistics, too! When recruiting [[squads]], at at [[barracks]] there is a base fixed cost PLUS a variable cost of kitting them out. If you have looted up a stockpile of weapons, gear, and ammo in your [[warehouse]] the barracks system will draw from those first (cheap) or else it will purchase their weapons on the black market for you (expensive).
+
 ## Standing
 Main article: [[Standing]]
 
