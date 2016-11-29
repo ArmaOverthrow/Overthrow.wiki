@@ -1,0 +1,1 @@
+Objectives are locations such as the [[fuel depot]] and [[airfields]], initially controlled by NATO and marked with a NATO flag.
