@@ -7,7 +7,7 @@ Recruited units and squads will use the BEST of the following items (if availabl
 * Handgun
 * Scope
 
-They will also use the best of the following items (if available) from the global resistance warehouse, or nothing at all.
+They will also use the best of the following items (if available) from the global resistance [[warehouse]], or nothing at all.
 
 * Helmet
 * Vest
