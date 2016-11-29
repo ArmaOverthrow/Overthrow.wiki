@@ -1,4 +1,4 @@
-Building can be accessed via the main 'Y' menu on the left. Different locations will offer different choices for building.
+The "Build" mode can be accessed via the main 'Y' menu on the left. Different locations will offer different choices for building.
 
 # [[Camp]]
 You cannot build at camps
