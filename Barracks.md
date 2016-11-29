@@ -17,4 +17,5 @@ The following is included in base price:
 * Ammunition
 * Backpack
 * Medical Supplies (where applicable)
+* Vehicles (where applicable)
 * Auxiliary items (Radio, Bino, etc)
