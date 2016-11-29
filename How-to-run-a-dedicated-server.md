@@ -86,6 +86,8 @@ cd /D "C:\Program Files (x86)\Steam\steamapps\common\Arma 3"
 
 Double click the .bat file and it should connect to your server as "headlessclient" and begin taking load when you next spawn in any units.
 
+Please note: Recruited units/squads currently remain local to their owner. This can cause undue load on your system if you have a lot of them (even when running a headless client). This will be revisited but be aware for now.
+
 # FAQ
 ## What happens when no one is online?
 Time will still pass at the same rate. NATO will not begin any attacks. Criminal gangs will not be created but existing ones will remain. Radio towers and police stations will still affect stability at the normal rate.
