@@ -1,0 +1,1 @@
+A camp can be placed using the 'Y' menu (see: [[Placing items]]) and used as a [[fast travel]] point for all players.
