@@ -8,6 +8,8 @@ Overthrow is a dynamic single-player/co-op revolution campaign mod for ARMA 3 Ap
 * [[How to join the public server]]
 * [[How to run a dedicated server]]
 
+___
+
 # Background
 The year is 2025. It has been five years since NATO forces conducted a short but effective war on the tiny Pacific nation of Tanoa. Faced with mounting international pressure after news of atrocities spread across social media and the internet, NATO decisively acted to remove the Tanoan dictator Waqa Vunakece. Since the downfall of the Vunakece regime, Tanoa's economic situation has declined, and efforts to transform the country into an independent democracy have failed. Earlier this year, Tanoan pro-democratic movements had begun to rapidly expand on social media sites, and by March the hashtag #FreeTanoa was trending yet again.
 
