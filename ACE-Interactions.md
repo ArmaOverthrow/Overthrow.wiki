@@ -1,6 +1,4 @@
-<<In development>>
-
-#ACE Interactions
+(In development)
 
 ACE3 is a mod that does xx and yy and thus changes some familiar mechanics within arma.
 This article explains the ACE configuration and customisations made within the Overthrow mod.
