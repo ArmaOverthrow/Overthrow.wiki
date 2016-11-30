@@ -34,6 +34,7 @@ To perform interactions on _others or objects_, hold down the left Windows key o
 * ACE adds a "cargo" to each vehicle that is independent of its inventory, where you can store spare wheels, static weapons, crates, and other objects. Use ACE-interact -> load on objects placed next to the vehicle.
 * You can also move human lift-able objects around, including the objects mentioned above. You can use this to re-position items (e.g. that pesky map) within your home, set-up static weapons in just the right spot, and carry things to your loot-truck for loading. Use ACE-interact -> carry / drag on the object to manipulate it.
 * You can use ACE self-interact to attach chemlights or IR strobes to yourself to make it easier for your squad-mates to see you at night / not drop bombs on you.
+***Pro-tip**: You can load static MGs or Mortars into cargo directly without needing to dismantle them.
 
 ##Weapons
 * Titans
