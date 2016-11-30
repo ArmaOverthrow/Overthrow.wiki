@@ -81,5 +81,10 @@ In your main menu under 'Y' there is also an option to 'build' useful buildings 
 #Development and where this mod is going
 Check our public roadmap and task board at https://github.com/armazac/Overthrow/projects for the latest information on what's happening with Overthrow.
 
+## Interacting with people and objects
+Main article: [[ACE Interactions]]
+
+Overthrow requires the ACE3 addon for Arma 3. It allows for more realistic and complex interactions including healing, repairs, moving objects, and more.
+
 #Need more help?
 Join our public discord channel! https://discord.gg/R3ghxge
