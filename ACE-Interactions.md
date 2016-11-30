@@ -42,7 +42,7 @@ Press Esc in-game and look for the "ACE Options" menu at the top left to review 
 * You can use ACE self-interact to attach chemlights or IR strobes to yourself to make it easier for your squad-mates to see you at night / not drop bombs on you.
 * **Pro-tip**: You can load static MGs or Mortars into cargo directly without needing to dismantle them.
 
-##Weapons (coming soon)
+##Weapons
 * Titans: [Read this](http://ace3mod.com/wiki/feature/javelin.html) (**Pro-tip**: beware the backblast!)
 * Grenades: [Press Shift-G / Watch this](https://www.youtube.com/watch?v=ZqoLlXGDZRc&list=PLMlCk2uuO_lSewmQQ3NiMEKelsYszwU_C&index=3)
 * Explosives: [Watch this](https://www.youtube.com/watch?v=cpqLlq6I-II&list=PLMlCk2uuO_lSewmQQ3NiMEKelsYszwU_C&index=29)
