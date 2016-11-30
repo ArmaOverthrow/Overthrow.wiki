@@ -24,9 +24,12 @@ To perform interactions on _others or objects_, hold down the left Windows key o
 
 * You can load unconscious comrades into vehicles to get them to safety using the load patient option near a vehicle. You may need to carry (faster, cant shoot) or drag (slower, can still shoot) them there first.
 
-##Repairing
-* Everyone's an engineer
-* Toolkits
+##Field Repairs
+* Overthrow has the ACE repair system configured in basic mode. All players are given ACE engineer / repair roles, which speeds up actions and enables you to use all equipment. All you need is a toolkit!
+* With your trusty toolkit in your backpack, you simply walk up to the vehicle and use your ACE interact key on the various parts. You may need to approach the vehicle from different angles to get to all the damaged sections.
+* Broken wheels can be swapped out for fresh ones, if you have them. Place a spare wheel on the ground near the vehicle, and ACE interact on the damaged wheel. (See below section on [[Manipulating Objects]])
+* Once a vehicle has exploded, it cannot be repaired.
+* Building a [[Workshop]] at your FOB will allow you to fully repair vehicles in one go.
 
 ##Weapons
 * Titans
@@ -35,7 +38,7 @@ To perform interactions on _others or objects_, hold down the left Windows key o
 * Barrel swap and weapon jams
 
 ##Manipulating objects
-* Loading, carrying, dragging
+* Cargo, Loading, carrying, dragging
 * Attaching things
 * Explosives and mines
 
