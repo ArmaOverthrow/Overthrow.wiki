@@ -20,9 +20,9 @@ To perform interactions on _others or objects_, hold down the left Windows key o
 
 ![ACE3 basic medic guide](https://camo.githubusercontent.com/55260b452ca027a37f9bfdc0547cf37508c8c371/687474703a2f2f692e696d6775722e636f6d2f53556562635a4e2e6a7067)
 
-5. If you don't have epinephrine, but a fully equipped cas-evac is on it's way, you can give CPR instead (which will add extra seconds to the revive-timer). Just do CPR constantly until help arrives.
+* If you don't have epinephrine, but a fully equipped cas-evac is on it's way, you can give CPR instead (which will add extra seconds to the revive-timer). Just do CPR constantly until help arrives.
 
-6. You can load unconscious comrades into vehicles to get them to safety using the load patient option near a vehicle. You may need to carry (faster, cant shoot) or drag (slower, can still shoot) them there first.
+* You can load unconscious comrades into vehicles to get them to safety using the load patient option near a vehicle. You may need to carry (faster, cant shoot) or drag (slower, can still shoot) them there first.
 
 ##Repairing
 * Everyone's an engineer
