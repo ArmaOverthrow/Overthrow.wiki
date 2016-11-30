@@ -14,14 +14,13 @@ To perform interactions on _others or objects_, hold down the left Windows key o
 
 ###How to medic:
 1. Use the ACE interact key when looking at the patient, or the self interact key
-2. You will notice that various body parts will be either white (good); yellow (owie); or red (very owie)
+2. You will notice that various body parts will be either white (good); yellow (owie); or red (very owie).
 3. As you mouse over each one you will have options to apply various treatments. Note that medic actions use the patient's supplies up first before dipping into yours.
 4. Follow the below flowchart to medic like a pro:
 
 ![ACE3 basic medic guide](https://camo.githubusercontent.com/55260b452ca027a37f9bfdc0547cf37508c8c371/687474703a2f2f692e696d6775722e636f6d2f53556562635a4e2e6a7067)
 
 * If you don't have epinephrine, but a fully equipped cas-evac is on it's way, you can give CPR instead (which will add extra seconds to the revive-timer). Just do CPR constantly until help arrives.
-
 * You can load unconscious comrades into vehicles to get them to safety using the load patient option near a vehicle. You may need to carry (faster, cant shoot) or drag (slower, can still shoot) them there first.
 
 ##Field Repairs
@@ -31,16 +30,17 @@ To perform interactions on _others or objects_, hold down the left Windows key o
 * Once a vehicle has exploded, it cannot be repaired.
 * Building a [[Workshop]] at your FOB will allow you to fully repair vehicles in one go.
 
+##Manipulating objects
+* ACE adds a "cargo" to each vehicle that is independent of its inventory, where you can store spare wheels, static weapons, crates, and other objects. Use ACE-interact -> load on objects placed next to the vehicle.
+* You can also move human lift-able objects around, including the objects mentioned above. You can use this to re-position items (e.g. that pesky map) within your home, set-up static weapons in just the right spot, and carry things to your loot-truck for loading. Use ACE-interact -> carry / drag on the object to manipulate it.
+* You can use ACE self-interact to attach chemlights or IR strobes to yourself to make it easier for your squad-mates to see you at night / not drop bombs on you.
+
 ##Weapons
 * Titans
+* Explosives
 * Static weapons and ranging
 * Rifle Scopes and range cards
 * Barrel swap and weapon jams
-
-##Manipulating objects
-* Cargo, Loading, carrying, dragging
-* Attaching things
-* Explosives and mines
 
 ##References and other resources:
 The ACE wiki (link)
