@@ -26,8 +26,8 @@ Press Esc in-game and look for the "ACE Options" menu at the top left to review 
 ![ACE3 basic medic guide](https://camo.githubusercontent.com/55260b452ca027a37f9bfdc0547cf37508c8c371/687474703a2f2f692e696d6775722e636f6d2f53556562635a4e2e6a7067)
 
 * Morphine and epinephrine are administered to arms and legs only (no pulp fiction RP please)
-* If you don't have epinephrine, but a fully equipped cas-evac is on it's way, you can give CPR instead (which will add extra seconds to the revive-timer). Just do CPR constantly until help arrives.
 * You can load unconscious comrades into vehicles to get them to safety using the load patient option near a vehicle. You may need to carry (faster, cant shoot) or drag (slower, can still shoot) them there first.
+* **Pro-tip**: If you don't have epinephrine, but a fully equipped cas-evac is on it's way, you can give CPR instead (which will add extra seconds to the revive-timer). Just do CPR constantly until help arrives.
 
 ##Field Repairs
 * Overthrow has the ACE repair system configured in basic mode. All players are given ACE engineer / repair roles, which speeds up actions and enables you to use all equipment. All you need is a toolkit!
@@ -43,15 +43,13 @@ Press Esc in-game and look for the "ACE Options" menu at the top left to review 
 * **Pro-tip**: You can load static MGs or Mortars into cargo directly without needing to dismantle them.
 
 ##Weapons (coming soon)
-* Titans: Bring up the scope, switch to thermal vision with the N key. Line up "hot" target in crosshairs and hold T until lock established. Pressing Ctrl-Tab will toggle the missile flying a direct or ballistic (hi) path to target.
+* Titans: [Read this](http://ace3mod.com/wiki/feature/javelin.html) (**Pro-tip**: beware the backblast!)
 * Grenades: [Press Shift-G / Watch this](https://www.youtube.com/watch?v=ZqoLlXGDZRc&list=PLMlCk2uuO_lSewmQQ3NiMEKelsYszwU_C&index=3)
 * Explosives: [Watch this](https://www.youtube.com/watch?v=cpqLlq6I-II&list=PLMlCk2uuO_lSewmQQ3NiMEKelsYszwU_C&index=29)
 * Static weapons and ranging: (press TAB to auto-set the correct range/elevation to what is in your crosshairs. Works with vehicle-mounted weapons too!
 * Sniper scopes and range cards: Use a range-finder and a range card item to correctly sight in your weapon (PgUp/Dn keys). It makes sniping a real challenge!
 
 ##References and other resources:
-[ACE3 Wiki page](http://ace3mod.com/wiki/feature/)
-
-[Basic ACE setup tutorial (old version)](https://www.youtube.com/watch?v=UjmRVpvX6nM)
-
-[Rifling Matters MilSim ACE3 tutorial](https://riflingmatters.com/wiki/Advanced_Combat_Environment_3)
+* [ACE3 Wiki page](http://ace3mod.com/wiki/feature/)
+* [Basic ACE setup tutorial (old version)](https://www.youtube.com/watch?v=UjmRVpvX6nM)
+* [Rifling Matters MilSim ACE3 tutorial](https://riflingmatters.com/wiki/Advanced_Combat_Environment_3)
