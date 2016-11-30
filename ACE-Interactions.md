@@ -1,29 +1,44 @@
 (In development)
 
-ACE3 is a mod that does xx and yy and thus changes some familiar mechanics within arma.
-This article explains the ACE configuration and customisations made within the Overthrow mod.
+ACE3 is a mod that adds realism-oriented features to Arma 3, and thus changes some familiar mechanics within the game.
+This article explains the ACE configuration and customisations made within the Overthrow mod. It is written as a supplement to the existing [ACE3 Wiki page](http://ace3mod.com/wiki/feature/).
 
-Healing
-* Everyone's a medic
-* Suggest using health menu - H
-* What does / doesn't work
-* First aid (Bandage -> Pain -> Blood? -> Epi / CPR repeat 
+##General
+To perform interactions on _yourself_, hold down the Ctrl+ left Windows keys, and use the mouse to point at the different options. Releasing the keys will perform the selected action.
 
-Repairing
+To perform interactions on _others or objects_, hold down the left Windows key only, and use the mouse to point at the various interaction icons.
+
+##Healing
+* Overthrow has the ACE Medical system configured in basic mode. All players are given ACE medic roles, which speeds up actions and enables you to use all equipment.
+* In basic mode, the only medic items that are used are: bandages, morphine, epinephrine, and blood. (You may find other items e.g. saline, but they will have no effect).
+
+###How to medic:
+1. Use the ACE interact key when looking at the patient, or the self interact key
+2. You will notice that various body parts will be either white (good); yellow (owie); or red (very owie)
+3. As you mouse over each one you will have options to apply various treatments. Note that medic actions use the patient's supplies up first before dipping into yours.
+4. Follow the below flowchart to medic like a pro:
+
+![ACE3 basic medic guide](https://camo.githubusercontent.com/55260b452ca027a37f9bfdc0547cf37508c8c371/687474703a2f2f692e696d6775722e636f6d2f53556562635a4e2e6a7067)
+
+5. If you don't have epinephrine, but a fully equipped cas-evac is on it's way, you can give CPR instead (which will add extra seconds to the revive-timer). Just do CPR constantly until help arrives.
+
+6. You can load unconscious comrades into vehicles to get them to safety using the load patient option near a vehicle. You may need to carry (faster, cant shoot) or drag (slower, can still shoot) them there first.
+
+##Repairing
 * Everyone's an engineer
 * Toolkits
 
-Weapons
+##Weapons
 * Titans
 * Static weapons and ranging
 * Rifle Scopes and range cards
 * Barrel swap and weapon jams
 
-Manipulating objects
+##Manipulating objects
 * Loading, carrying, dragging
 * Attaching things
 * Explosives and mines
 
-References and other resources:
+##References and other resources:
 The ACE wiki (link)
 Youtube links?
