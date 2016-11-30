@@ -10,8 +10,9 @@ Overthrow is a dynamic single-player/co-op revolution campaign mod for ARMA 3 Ap
 
 ___
 
-* [[How to start]]
-
+# Really Important Stuff
+* [[How to start]] - How to get started in Overthrow
+* [[ACE Interactions]] - How to move stuff around, repair, heal etc
 ___
 
 # Background
