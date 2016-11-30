@@ -7,8 +7,11 @@ Overthrow is a dynamic single-player/co-op revolution campaign mod for ARMA 3 Ap
 * [[Co-Op]]
 * [[How to join the public server]]
 * [[How to run a dedicated server]]
+
 ___
+
 * [[How to start]]
+
 ___
 
 # Background
