@@ -21,7 +21,7 @@ In your starting house there is a map, scroll your mouse wheel on it and choose 
 ## Trade
 Stability and your standing affects local prices, as well as the population of the town. Buy where stability, population and your standing is high, sell where stability/population is low and your standing is high/neutral. Most (but not all) shops in Tanoa are open 24/7 and have an inventory they will keep track of. Trade does not affect stability but buying legal items does have a slight positive effect on standing.
 
-Upgrading your [[Trade]] perk can give you lower buy prices when [[Export Import|importing]] and increase trade profits.
+Upgrading your [[Trade]] perk can give you lower buy prices when [[importing|Export Import]] and increase trade profits.
 
 ## Deal drugs
 Black market dealers will sell you various drugs that can be sold to civilians by approaching them and asking but be careful, if NATO see you or find any using their "stop and search" powers they will confiscate it and you will forfeit any funds used to acquire them. If criminals see you dealing to civilians they will just open fire, as you are dealing on their turf.
