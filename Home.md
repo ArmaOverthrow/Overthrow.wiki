@@ -12,8 +12,8 @@ ___
 
 # Really Important Stuff
 * [[Basic Concepts]] - The mechanics of revolution
-* [[Stability]] - WTF is stability?
 * [[How to start]] - How to get started in Overthrow
+* [[Stability]] - How to actually overthrow
 * [[ACE Interactions]] - How to move stuff around, repair, heal, use a titan etc
 
 ___
