@@ -27,6 +27,8 @@ Walking up to a civilian, pressing 'Y' and choosing 'Talk' will allow you to rec
 
 Building a [[Barracks]] at captured objectives allows you to recruit entire equipped [[squads]] into your [[High Command]] bar. When recruiting [[squads]], at at [[barracks]] there is a base fixed cost PLUS a variable cost of kitting them out. If you have looted up a stockpile of weapons, gear, and ammo in your [[warehouse]] the barracks system will draw from those first (cheap) or else it will purchase their weapons on the black market for you (expensive). Building a revolutionary army requires logistics, too! 
 
+Controlling your recruits is done via the default Arma 3 AI commands, check out this great guide by Jester814 for more info: https://www.youtube.com/watch?v=3-fZJm7mhfk
+
 ## Standing
 Main article: [[Standing]]
 
