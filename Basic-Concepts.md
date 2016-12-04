@@ -12,7 +12,7 @@ Main article: [[Money]]
 
 Making money can be done many ways. Stores are marked with a ($) on the map when you zoom into a town and will contain a shopkeeper that will buy legal items from you (radios, rangefinders, watches etc) as well as sell them back to you at a highly inflated cost.
 
-If you can get to one of the two major ports in Tanoa (Lijnhaven or Blue-Pearl) you can drive up to the marked building, press 'Y' and export the contents of your vehicle. If the resistance controls the port you can also export illegal items such as weapons and ammunition.
+If you can get to one of the two major ports in Tanoa (Lijnhaven or Blue-Pearl) you can drive up to the marked building, press 'Y' and export the contents of your vehicle. If the resistance controls the port you can also [[Import Export|export]] illegal items such as weapons and ammunition.
 
 Upgrading your [[Trade]] perk in the character sheet will get you cheaper buy prices.
 
