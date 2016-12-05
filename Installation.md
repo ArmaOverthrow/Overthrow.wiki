@@ -14,8 +14,9 @@ If, for whatever reason you cannot use Steam..
 1. Download ACE3 from http://ace3mod.com/
 1. Download the latest version of Overthrow from https://github.com/jabberzac/Overthrow/releases
 1. Unzip the 3 files somewhere
-
-Open your Arma 3 Launcher, click on "Mods", click "Local Mod" and load each of the directories that were created (hint: they start with "@")
+1. Open your Arma 3 Launcher, click on "Mods" > "Local Mod"
+1. Find the @Overthrow directory that was unzipped and load it
+1. Repeat for CBA and ACE
 
 ![](http://i.imgur.com/0QPqh3h.png)
 
