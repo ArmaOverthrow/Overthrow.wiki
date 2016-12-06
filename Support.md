@@ -1,5 +1,5 @@
 # Places to get support:
-* [Overthrow Discord Channel] (https://discord.gg/R3ghxge) - Devs idle in here, adn there are plenty of other players to provide assistance and advice.
+* [Overthrow Discord Channel] (https://discord.gg/R3ghxge) - There are plenty of other players to provide assistance and advice. Developers too!
 * This wiki!
 
 # How to access your Arma 3 log files:
