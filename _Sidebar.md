@@ -4,6 +4,7 @@
 * [[Co-Op]]
 * [[How to join the public server]]
 * [[How to run a dedicated server]]
+* [[Support]]
 
 # Development
 * [Roadmap](https://github.com/armazac/Overthrow/projects)
