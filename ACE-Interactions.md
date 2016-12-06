@@ -36,6 +36,12 @@ Press Esc in-game and look for the "ACE Options" menu at the top left to review 
 * Once a vehicle has exploded, it cannot be repaired.
 * **Pro-tip**: Building a [[Workshop]] at your FOB will allow you to fully repair vehicles in one go.
 
+##Refuelling
+* Refuelling with a fuel truck is a bit trickier in ACE than in basic Arma.
+* Park your fuel truck next to the vehicle to be refuelled. Use ACE interact on the truck to "disconnect the fuel nozzle" and then walk it to the other vehicle, using ACE interact on it to "connect fuel nozzle".
+* You then need to use ACE interact again to commence refuelling
+* Disconnect and put away the fuel nozzle, doing the above steps in reverse
+
 ##Manipulating objects
 * ACE adds a "cargo" to each vehicle that is independent of its inventory, where you can store spare wheels, static weapons, crates, and other objects. Use ACE-interact -> load on objects placed next to the vehicle.
 * You can also move human lift-able objects around, including the objects mentioned above. You can use this to re-position items (e.g. that pesky map) within your home, set-up static weapons in just the right spot, and carry things to your [[loot]]-truck for loading. Use ACE-interact -> carry / drag on the object to manipulate it.
