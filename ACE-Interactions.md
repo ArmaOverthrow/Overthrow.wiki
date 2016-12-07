@@ -38,9 +38,9 @@ Press Esc in-game and look for the "ACE Options" menu at the top left to review 
 
 ##Refuelling
 * Refuelling with a fuel truck is a bit trickier in ACE than in basic Arma.
-* Park your fuel truck next to the vehicle to be refuelled. Use ACE interact on the truck to "disconnect the fuel nozzle" and then walk it to the other vehicle, using ACE interact on it to "connect fuel nozzle".
-* You then need to use ACE interact again to commence refuelling
+* Park your fuel truck next to the vehicle to be refuelled. Use ACE interact on the truck to "disconnect the fuel nozzle" and then walk it to the other vehicle, using ACE interact on it to "connect fuel nozzle".You then need to use ACE interact again to commence refuelling.
 * Disconnect and put away the fuel nozzle, doing the above steps in reverse
+* For more info, refer to the [ACE wiki article on refuelling](http://ace3mod.com/wiki/feature/refuel.html)
 
 ##Manipulating objects
 * ACE adds a "cargo" to each vehicle that is independent of its inventory, where you can store spare wheels, static weapons, crates, and other objects. Use ACE-interact -> load on objects placed next to the vehicle.
