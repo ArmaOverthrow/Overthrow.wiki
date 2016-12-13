@@ -5,6 +5,7 @@
 * [[How to join the public server]]
 * [[How to run a dedicated server]]
 * [[Support]]
+* [[FAQ]]
 
 # Development
 * [Roadmap](https://github.com/armazac/Overthrow/projects)
