@@ -11,14 +11,7 @@ Copy these folders as is to your server's root folder.
 
 # MPMissions?
 
-You DO NOT need anything in your mpmissions folder, all Overthrow missions are included with the mod, simply use the mission voting screen or use the following in your server.cfg.
-
-```
-class Missions
-{
-	class OverthrowTanoaMP{};
-};
-```
+You DO NOT need anything in your mpmissions folder, all Overthrow missions are included with the mod, simply use the mission voting screen.
 
 # Server keys
 Copy the key signatures to your server's "Keys" folder as you would for any other mod. Each of those 3 folders contains a "keys" folder, copy all of the ".bikey" files from them to your server's own "/Keys" folder so it looks something like this:
