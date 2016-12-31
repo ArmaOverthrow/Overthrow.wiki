@@ -9,8 +9,9 @@ Overthrow is a dynamic single-player/co-op revolution campaign mod for ARMA 3 Ap
 * [[How to run a dedicated server]]
 
 ___
+
 # Known Issues
-This mod is in an ALPHA state, there are lots of bugs both known and unknown.
+This mod is in an ALPHA state, there are lots of bugs both known and unknown. Please be patient.
 
 * Vehicle attached weapons are not saved in persistent save
 * Recruits often get scared and will stay still for up to 10 mins, just wait
