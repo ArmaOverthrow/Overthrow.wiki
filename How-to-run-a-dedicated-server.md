@@ -88,6 +88,11 @@ Time will still pass at the same rate. NATO will not begin any attacks. Criminal
 ## What happens when I disconnect/reconnect (or crash)
 Your recruited AI will remain doing whatever it was they were doing, you will regain control of them when you reconnect. The loadout you had at disconnection will be re-applied on connection. Your money, owned buildings and all character progress etc will all be retained per server.
 
+##Why can't I vote for the Overthrow mission once I start my ARMA client
+You may need to set these parameters in your server.cfg:
+voteMissionPlayers = 1;
+voteThreshold = 0.33;
+
 ## How do I load my persistent save?
 Restart your server  and select the mission again (or use the #restart admin command) then choose "Load Persistent Save".
 
