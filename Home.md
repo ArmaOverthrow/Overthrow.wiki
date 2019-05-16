@@ -1,1 +1,1 @@
-WIKI HAS MOVED TO http://wiki.armaoverthrow.com/ 
+WIKI HAS MOVED TO http://armaoverthrow.com/ 
